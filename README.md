@@ -1,4 +1,6 @@
 **"CareFlow": Clinical Pathway Process Mining**
+
+
 Use Case: A hospital administrator uses CareFlow. The pipeline ingests raw, timestamped event logs from
 the hospital's Electronic Health Record (EHR) system (e.g., Patient A: Triage at 10:00 -> X-Ray at 10:15 ->
 Triage at 10:30). Using Process Mining algorithms, it generates a visual "Spaghetti Diagram" of actual
