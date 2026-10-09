@@ -13,15 +13,21 @@ CareFlow Doesn't Just Measure Wait Times. It Explains Them.
 Traditional BI
 
 Shows averages
+
 Reports symptoms
+
 Static dashboards
+
 Limited root-cause visibility
 
 CareFlow
 
 Discovers real patient journeys
+
 Detects hidden bottlenecks
+
 Identifies process deviations
+
 Enables data-driven operational improvements
 
 One-Line Pitch
